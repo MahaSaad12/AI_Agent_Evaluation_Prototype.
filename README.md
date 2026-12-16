@@ -130,6 +130,3 @@ Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany
 - [LinkedIn](https://www.linkedin.com/in/mahasaad91/)
 - [Portfolio](https://mahasaad12.github.io/My_portfolio_234/)
 
-## Disclaimer
-
-This is an independent academic research prototype using synthetic engineering data. It does not use proprietary BMW Group data or claim affiliation with BMW.
